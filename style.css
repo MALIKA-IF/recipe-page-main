@@ -1,3 +1,119 @@
+body{
+   background-color: rgb(255, 240, 240)
+}
+
 img{
-    
+   border-radius: 15px;
+   width: 500px;
+   height: fit-content;
+}
+.designe
+{
+   display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: left;
+  margin-top: 10%; 
+  margin-left: 26%;
+  margin-right: 26%;
+  margin-bottom: 10%;
+  background-color: white;
+  padding-top: 2%;
+}
+ .designe h1{
+   padding-top: 2%;
+   padding-bottom: 1%;
+    font-size: 200%;
+    font-family: Young Serif;
+    font-weight: bold;
+}
+.designe p{
+   font-size: 16px;
+   font-family:Young Serif;
+   padding-bottom: 0%;
+   color: hsl(30, 10%, 34%);
+}
+
+.article
+{
+   text-align: left;
+   padding-left: 10%;
+}
+
+.article2 h3
+{
+   color: hsl(332, 51%, 32%);
+   font-size: 20px;
+   font-weight: bold;
+}
+
+.article2 
+{
+  padding: 1%;
+  padding-right: 35%; 
+}
+
+.article3 h2
+{
+   color: hsl(14, 45%, 36%);
+   font-size: 30px;
+
+}
+
+.article3
+{
+   padding-right: 10%;
+}
+
+.article3 ul li
+{
+   color: hsl(30, 10%, 34%);
+   padding-bottom: 1%;
+   padding-top: 1%;
+}
+.article4
+{
+   padding-left: 10%;
+}
+
+.article4 h2
+{
+   color: hsl(14, 45%, 36%);
+   font-size: 30px;
+}
+
+.article4 span{
+   color: hsl(30, 10%, 34%);
+   font-weight: bold;
+}
+
+.article4 ol li{
+
+   color: hsl(30, 10%, 34%);
+   padding-bottom: 1%;
+   padding-top: 1%;
+   
+}
+
+
+table {
+   width: 100%;
+   border-collapse: collapse;
+   
+}
+.value{
+   color: hsl(14, 45%, 36%);
+   font-weight: bold;
+}
+table td
+{
+   padding: 10px 0;
+   border-bottom: 1px solid #ddd;
+   text-align: center;
+
+}
+.attribution
+{
+   text-align: center;
+   padding: 0px 0px 50px 0px;
 }
